@@ -4,8 +4,8 @@ const navLinks = document.getElementById("navLinks");
 const contactForm = document.getElementById("contactForm");
 const formNote = document.getElementById("formNote");
 
-// برای فعال‌کردن فرم، ایمیل خودت را در خط زیر قرار بده.
-const CONTACT_EMAIL = "your-email@example.com";
+// ایمیل دریافت پیام‌های فرم تماس
+const CONTACT_EMAIL = "amirrezanajar0378@gmail.com";
 
 if (localStorage.getItem("portfolio-theme") === "light") {
   document.body.classList.add("light");
@@ -37,10 +37,6 @@ document.getElementById("year").textContent = new Date().getFullYear();
 
 contactForm.addEventListener("submit", event => {
   event.preventDefault();
-  if (CONTACT_EMAIL === "your-email@example.com") {
-    formNote.textContent = "ابتدا ایمیل خودت را در متغیر CONTACT_EMAIL داخل فایل script.js وارد کن.";
-    return;
-  }
   const data = new FormData(contactForm);
   const subject = encodeURIComponent("پیام از وب‌سایت شخصی");
   const body = encodeURIComponent(
