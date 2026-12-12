@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="وب‌سایت شخصی و نمونه‌کارهای امیر">
+  <title>امیر | طراح و توسعه‌دهنده وب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="ناوبری اصلی">
+      <a class="brand" href="#home">AM<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="باز کردن منو" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">خانه</a><a href="#about">درباره من</a><a href="#skills">مهارت‌ها</a><a href="#projects">پروژه‌ها</a><a href="#contact">ارتباط</a>
+      </div>
+      <button class="theme-toggle" id="themeToggle" aria-label="تغییر پوسته">☼</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">سلام، خوش اومدی</p>
+        <h1>من <span>امیر</span> هستم؛<br>علاقه‌مند به دنیای وب.</h1>
+        <p class="hero-text">اینجا می‌تونی با من، مهارت‌هام و پروژه‌هایی که می‌سازم آشنا بشی.</p>
+        <div class="hero-actions"><a class="btn primary" href="#projects">دیدن پروژه‌ها</a><a class="btn secondary" href="#contact">ارتباط با من</a></div>
+      </div>
+      <div class="hero-art" aria-label="طرح گرافیکی">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="hero-card"><span class="code-mark">&lt;/&gt;</span><strong>IDEAS → REALITY</strong><small>طراحی · کدنویسی · خلاقیت</small></div>
+        <span class="floating-dot dot-one"></span><span class="floating-dot dot-two"></span>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">کمی درباره من</p><h2>از ایده تا اجرا</h2></div>
+      <div class="about-panel"><p>به طراحی و ساخت وب‌سایت علاقه دارم و از یاد گرفتن فناوری‌های جدید لذت می‌برم. هدفم اینه که با تمرین و ساخت پروژه‌های واقعی، مهارت‌هام رو هر روز بهتر کنم و ایده‌ها رو به تجربه‌های دیجیتال جذاب تبدیل کنم.</p><div class="about-stats"><div><strong>01</strong><span>کنجکاوی</span></div><div><strong>02</strong><span>یادگیری</span></div><div><strong>03</strong><span>ساختن</span></div></div></div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">ابزارهای من</p><h2>مهارت‌ها</h2></div>
+      <div class="skill-grid">
+        <article class="skill-card"><span>HTML</span><p>ساختاردهی صفحات وب</p></article>
+        <article class="skill-card"><span>CSS</span><p>استایل و طراحی واکنش‌گرا</p></article>
+        <article class="skill-card"><span>JS</span><p>تعامل و قابلیت‌های پویا</p></article>
+        <article class="skill-card"><span>GIT</span><p>مدیریت نسخه و انتشار پروژه</p></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading"><p class="eyebrow">چیزهایی که ساخته‌ام</p><h2>پروژه‌ها</h2></div>
+      <div class="project-grid">
+        <article class="project-card"><div class="project-visual visual-one">01</div><div class="project-info"><h3>وب‌سایت نمونه‌کار</h3><p>یک فضای شخصی برای معرفی مهارت‌ها و پروژه‌ها.</p><span>HTML · CSS · JavaScript</span></div></article>
+        <article class="project-card"><div class="project-visual visual-two">02</div><div class="project-info"><h3>پروژه‌های در حال ساخت</h3><p>ایده‌های تازه‌ای که به‌مرور به این بخش اضافه می‌شوند.</p><span>در حال توسعه</span></div></article>
+      </div>
+    </section>
+
+    <section class="section container contact-section" id="contact">
+      <div class="section-heading"><p class="eyebrow">در تماس باشیم</p><h2>ایده‌ای داری؟</h2><p>برای همکاری یا گفت‌وگو، پیامت رو بنویس.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label for="senderName">نام</label><input id="senderName" name="name" type="text" placeholder="نام شما" required>
+        <label for="senderEmail">ایمیل</label><input id="senderEmail" name="email" type="email" placeholder="ایمیل شما" required>
+        <label for="senderMessage">پیام</label><textarea id="senderMessage" name="message" rows="5" placeholder="پیامت رو اینجا بنویس..." required></textarea>
+        <button class="btn primary" type="submit">ارسال پیام</button>
+        <p class="form-note" id="formNote">برای فعال شدن ارسال، ایمیل خودت رو در فایل script.js جایگزین کن.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="container footer-inner"><a class="brand" href="#home">AM<span>.</span></a><p>ساخته‌شده با علاقه و کمی کد ✦</p><span>© <span id="year"></span> امیر</span></div></footer>
+</body>
+</html>
